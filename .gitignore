@@ -1,0 +1,6 @@
+.venv
+.env
+.cursor
+cache
+__pycache__
+output.*.jsonl
